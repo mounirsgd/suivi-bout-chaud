@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-03T04:49:54",
+ "derniere_maj": "2026-12-03T12:17:12",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -7924,6 +7924,27 @@
    "duree_min": 10,
    "objectif_min": 10,
    "details": []
+  },
+  {
+   "date": "2026-12-03",
+   "ligne": "222",
+   "metrique": "MR2",
+   "duree_min": 127,
+   "objectif_min": 15,
+   "details": [
+    {
+     "tache": "Mise a l arche",
+     "texte": "Réglage clear and safe"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "ligne": "222",
+   "metrique": "PT1",
+   "duree_min": 10,
+   "objectif_min": 10,
+   "details": []
   }
  ],
  "demarrages": [
@@ -8426,6 +8447,14 @@
   {
    "date": "2026-12-04",
    "ligne": "233"
+  },
+  {
+   "date": "2026-12-07",
+   "ligne": "221"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232"
   }
  ],
  "causes": [
@@ -15551,6 +15580,13 @@
   {
    "date": "2026-12-03",
    "ligne": "222",
+   "tache": "Mise a l arche",
+   "cause": "Réglage clear and safe",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-03",
+   "ligne": "222",
    "tache": "TARGET (Grand T1)",
    "cause": "25 min",
    "type": "normal"
@@ -15602,6 +15638,69 @@
    "ligne": "233",
    "tache": "TARGET (Petit t1)",
    "cause": "100 min = catégorie 3 + changement charnières",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-07",
+   "ligne": "221",
+   "tache": "TARGET (Grand T1)",
+   "cause": "2h",
+   "type": "normal"
+  },
+  {
+   "date": "2026-12-07",
+   "ligne": "221",
+   "tache": "TARGET (Petit t1)",
+   "cause": "75 min = catégorie 3",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-07",
+   "ligne": "221",
+   "tache": "TARGET (Anticipation Feeder)",
+   "cause": "30 min =anticipation -29°C",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "tache": "TARGET (Grand T1)",
+   "cause": "4h",
+   "type": "normal"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "tache": "TARGET (Nettoyage)",
+   "cause": "Machine B",
+   "type": "normal"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "tache": "TARGET (Nettoyage)",
+   "cause": "Machine A",
+   "type": "normal"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "tache": "TARGET (Petit t1)",
+   "cause": "165 = catégorie 3+Changement intermédires et déflecteurs = 105+30+30",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "tache": "TARGET (Rondelle)",
+   "cause": "Machie A",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "tache": "TARGET (Anticipation Feeder)",
+   "cause": "30 min = Changement poinçon réfractaire machine B",
    "type": "libre"
   }
  ]
