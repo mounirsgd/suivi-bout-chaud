@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-03T12:17:12",
+ "derniere_maj": "2026-12-03T22:10:08",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8455,6 +8455,26 @@
   {
    "date": "2026-12-08",
    "ligne": "232"
+  },
+  {
+   "date": "2026-12-09",
+   "ligne": "224"
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "222"
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "233"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "235"
   }
  ],
  "causes": [
@@ -15701,6 +15721,83 @@
    "ligne": "232",
    "tache": "TARGET (Anticipation Feeder)",
    "cause": "30 min = Changement poinçon réfractaire machine B",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-09",
+   "ligne": "224",
+   "tache": "TARGET (Petit t1)",
+   "cause": "420 min = catégorie 4",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "222",
+   "tache": "TARGET (Grand T1)",
+   "cause": "1h40",
+   "type": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "222",
+   "tache": "TARGET (Petit t1)",
+   "cause": "45 min = catégorie 3",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "222",
+   "tache": "TARGET (Anticipation Feeder)",
+   "cause": "40 min = anticipation +36°C",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "233",
+   "tache": "TARGET (Grand T1)",
+   "cause": "2h15",
+   "type": "normal"
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "233",
+   "tache": "TARGET (Petit t1)",
+   "cause": "90 min= catégorie 3+changement charnières=75+15",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "tache": "TARGET (Grand T1)",
+   "cause": "1h35",
+   "type": "normal"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "tache": "TARGET (Petit t1)",
+   "cause": "40 min = catégorie 3",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "tache": "TARGET (Anticipation Feeder)",
+   "cause": "40 min = anticipation +35°C",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "235",
+   "tache": "TARGET (Grand T1)",
+   "cause": "2h50",
+   "type": "normal"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "235",
+   "tache": "TARGET (Petit t1)",
+   "cause": "125 min = catégorie 3+changement procédé+déflecteur = 75+30+20",
    "type": "libre"
   }
  ]
