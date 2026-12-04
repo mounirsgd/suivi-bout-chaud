@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-04T05:50:59",
+ "derniere_maj": "2026-12-04T11:34:42",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -7945,6 +7945,88 @@
    "duree_min": 10,
    "objectif_min": 10,
    "details": []
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "224",
+   "metrique": "MR2",
+   "duree_min": 50,
+   "objectif_min": 15,
+   "details": [
+    {
+     "tache": "Mise a l arche",
+     "texte": "Changement de lames"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "224",
+   "metrique": "NET",
+   "duree_min": 15,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "224",
+   "metrique": "PT1",
+   "duree_min": 55,
+   "objectif_min": 90,
+   "details": []
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "224",
+   "metrique": "RON",
+   "duree_min": 15,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "224",
+   "metrique": "TCH",
+   "duree_min": 135,
+   "objectif_min": 135,
+   "details": [
+    {
+     "tache": "Mise a l arche",
+     "texte": "Changement de lames"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "metrique": "MR2",
+   "duree_min": 52,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "metrique": "NET",
+   "duree_min": 15,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "metrique": "PT1",
+   "duree_min": 55,
+   "objectif_min": 100,
+   "details": []
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "metrique": "TCH",
+   "duree_min": 122,
+   "objectif_min": 130,
+   "details": []
   }
  ],
  "demarrages": [
@@ -15617,6 +15699,13 @@
    "tache": "TARGET (Petit t1)",
    "cause": "10min",
    "type": "normal"
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "224",
+   "tache": "Mise a l arche",
+   "cause": "Changement de lames",
+   "type": "libre"
   },
   {
    "date": "2026-12-04",
