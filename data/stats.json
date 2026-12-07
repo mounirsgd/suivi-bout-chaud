@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-07T11:36:17",
+ "derniere_maj": "2026-12-07T16:51:29",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -15835,7 +15835,7 @@
    "date": "2026-12-08",
    "ligne": "232",
    "tache": "TARGET (Petit t1)",
-   "cause": "165 = catégorie 3+Changement intermédires et déflecteurs = 105+30+30",
+   "cause": "165 = catégorie 3+Changement intermédaires = 105+30",
    "type": "libre"
   },
   {
