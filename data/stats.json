@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-07T23:36:46",
+ "derniere_maj": "2026-12-08T08:20:23",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8066,6 +8066,14 @@
    "metrique": "TCH",
    "duree_min": 252,
    "objectif_min": 120,
+   "details": []
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "metrique": "PT1",
+   "duree_min": 60,
+   "objectif_min": 165,
    "details": []
   }
  ],
