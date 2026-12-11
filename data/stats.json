@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-11T03:02:03",
+ "derniere_maj": "2026-12-11T12:08:26",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8228,6 +8228,86 @@
    "duree_min": 182,
    "objectif_min": 135,
    "details": []
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "metrique": "MR2",
+   "duree_min": 52,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "metrique": "NET",
+   "duree_min": 15,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "metrique": "PT1",
+   "duree_min": 75,
+   "objectif_min": 40,
+   "details": []
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "metrique": "RON",
+   "duree_min": 30,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "metrique": "TCH",
+   "duree_min": 157,
+   "objectif_min": 95,
+   "details": []
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "235",
+   "metrique": "MR2",
+   "duree_min": 76,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "235",
+   "metrique": "NET",
+   "duree_min": 15,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "235",
+   "metrique": "PT1",
+   "duree_min": 60,
+   "objectif_min": 125,
+   "details": []
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "235",
+   "metrique": "RON",
+   "duree_min": 25,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "235",
+   "metrique": "TCH",
+   "duree_min": 166,
+   "objectif_min": 170,
+   "details": []
   }
  ],
  "demarrages": [
@@ -16173,7 +16253,7 @@
    "date": "2026-12-14",
    "ligne": "222",
    "tache": "TARGET (Grand T1)",
-   "cause": "1h15",
+   "cause": "1h45",
    "type": "normal"
   },
   {
@@ -16181,6 +16261,13 @@
    "ligne": "222",
    "tache": "TARGET (Petit t1)",
    "cause": "45 min = catégorie 3",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-14",
+   "ligne": "222",
+   "tache": "TARGET (Anticipation Feeder)",
+   "cause": "30 min = changement poinçons+tube",
    "type": "libre"
   },
   {
@@ -16250,21 +16337,14 @@
    "date": "2026-12-16",
    "ligne": "222",
    "tache": "TARGET (Grand T1)",
-   "cause": "2h25",
+   "cause": "30 min",
    "type": "normal"
   },
   {
    "date": "2026-12-16",
    "ligne": "222",
    "tache": "TARGET (Petit t1)",
-   "cause": "85 min = catégorie 3",
-   "type": "libre"
-  },
-  {
-   "date": "2026-12-16",
-   "ligne": "222",
-   "tache": "TARGET (Anticipation Feeder)",
-   "cause": "30 min = changement poinçons et tube",
+   "cause": "15 min = catégorie 1",
    "type": "libre"
   },
   {
