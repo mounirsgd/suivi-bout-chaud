@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-15T07:21:20",
+ "derniere_maj": "2026-12-15T16:52:46",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8384,6 +8384,14 @@
   {
    "date": "2026-12-15",
    "ligne": "221",
+   "metrique": "MR2",
+   "duree_min": 175,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "221",
    "metrique": "NET",
    "duree_min": 30,
    "objectif_min": 15,
@@ -8392,9 +8400,81 @@
   {
    "date": "2026-12-15",
    "ligne": "221",
+   "metrique": "PT1",
+   "duree_min": 75,
+   "objectif_min": 95,
+   "details": []
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "221",
    "metrique": "RON",
    "duree_min": 19,
    "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "221",
+   "metrique": "TCH",
+   "duree_min": 280,
+   "objectif_min": 140,
+   "details": []
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "224",
+   "metrique": "MR2",
+   "duree_min": 42,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "224",
+   "metrique": "PT1",
+   "duree_min": 30,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "235",
+   "metrique": "MR2",
+   "duree_min": 105,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "235",
+   "metrique": "NET",
+   "duree_min": 15,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "235",
+   "metrique": "PT1",
+   "duree_min": 80,
+   "objectif_min": 110,
+   "details": []
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "235",
+   "metrique": "RON",
+   "duree_min": 35,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "235",
+   "metrique": "TCH",
+   "duree_min": 205,
+   "objectif_min": 155,
    "details": []
   }
  ],
@@ -16410,6 +16490,13 @@
   {
    "date": "2026-12-15",
    "ligne": "235",
+   "tache": "Debut section avec flacon",
+   "cause": "Erreur Fourreau",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "235",
    "tache": "TARGET (Grand T1)",
    "cause": "2h35",
    "type": "normal"
@@ -16455,6 +16542,13 @@
    "tache": "TARGET (Grand T1)",
    "cause": "25 min",
    "type": "normal"
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "235",
+   "tache": "TARGET (Petit t1)",
+   "cause": "Catégorie 1",
+   "type": "libre"
   },
   {
    "date": "2026-12-17",
