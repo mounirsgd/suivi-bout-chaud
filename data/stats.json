@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-17T08:28:46",
+ "derniere_maj": "2026-12-17T11:35:36",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8552,6 +8552,14 @@
   {
    "date": "2026-12-17",
    "ligne": "224",
+   "metrique": "MR2",
+   "duree_min": 69,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
    "metrique": "NET",
    "duree_min": 40,
    "objectif_min": 15,
@@ -8571,6 +8579,14 @@
    "metrique": "RON",
    "duree_min": 18,
    "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
+   "metrique": "TCH",
+   "duree_min": 186,
+   "objectif_min": 85,
    "details": []
   }
  ],
@@ -16684,6 +16700,13 @@
   {
    "date": "2026-12-17",
    "ligne": "224",
+   "tache": "Debut section avec flacon",
+   "cause": "Réglages section non conforme",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
    "tache": "TARGET (Grand T1)",
    "cause": "1h25",
    "type": "normal"
@@ -16720,14 +16743,14 @@
    "date": "2026-12-18",
    "ligne": "222",
    "tache": "TARGET (Grand T1)",
-   "cause": "2h10",
+   "cause": "1h35",
    "type": "normal"
   },
   {
    "date": "2026-12-18",
    "ligne": "222",
    "tache": "TARGET (Petit t1)",
-   "cause": "85 min = catégorie 3",
+   "cause": "60 min = catégorie 3",
    "type": "libre"
   },
   {
