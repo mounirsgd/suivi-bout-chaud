@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-18T08:19:32",
+ "derniere_maj": "2026-12-18T11:10:21",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8592,6 +8592,14 @@
   {
    "date": "2026-12-18",
    "ligne": "221",
+   "metrique": "MR2",
+   "duree_min": 79,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "221",
    "metrique": "PT1",
    "duree_min": 47,
    "objectif_min": 40,
@@ -8619,7 +8627,12 @@
    "metrique": "NET",
    "duree_min": 22,
    "objectif_min": 15,
-   "details": []
+   "details": [
+    {
+     "tache": "Nettoyage de machine",
+     "texte": "Machine très sale"
+    }
+   ]
   },
   {
    "date": "2026-12-18",
@@ -8635,7 +8648,12 @@
    "metrique": "TCH",
    "duree_min": 90,
    "objectif_min": 100,
-   "details": []
+   "details": [
+    {
+     "tache": "Nettoyage de machine",
+     "texte": "Machine très sale"
+    }
+   ]
   }
  ],
  "demarrages": [
@@ -16776,6 +16794,20 @@
   {
    "date": "2026-12-18",
    "ligne": "221",
+   "tache": "Demarrage section sans flacon",
+   "cause": "Réglages section non conforme",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "221",
+   "tache": "Debut section avec flacon",
+   "cause": "Tête de soufflage non conforme (bague cetie)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "221",
    "tache": "TARGET (Grand T1)",
    "cause": "1h25",
    "type": "normal"
@@ -16797,6 +16829,13 @@
   {
    "date": "2026-12-18",
    "ligne": "222",
+   "tache": "Nettoyage de machine",
+   "cause": "Machine très sale",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
    "tache": "Distributeur sous verre",
    "cause": "Enverrage goulotte",
    "type": "libre"
@@ -16805,7 +16844,7 @@
    "date": "2026-12-18",
    "ligne": "222",
    "tache": "Machine complete avec flacon",
-   "cause": "Sec 08 changement cylindre",
+   "cause": "Sec 12 changement cylindre",
    "type": "libre"
   },
   {
