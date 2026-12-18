@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-18T02:31:10",
+ "derniere_maj": "2026-12-18T08:19:32",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8588,6 +8588,54 @@
    "duree_min": 186,
    "objectif_min": 85,
    "details": []
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "221",
+   "metrique": "PT1",
+   "duree_min": 47,
+   "objectif_min": 40,
+   "details": []
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "221",
+   "metrique": "RON",
+   "duree_min": 18,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "metrique": "MR2",
+   "duree_min": 34,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "metrique": "NET",
+   "duree_min": 22,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "metrique": "PT1",
+   "duree_min": 34,
+   "objectif_min": 60,
+   "details": []
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "metrique": "TCH",
+   "duree_min": 90,
+   "objectif_min": 100,
+   "details": []
   }
  ],
  "demarrages": [
@@ -16721,6 +16769,13 @@
   {
    "date": "2026-12-18",
    "ligne": "221",
+   "tache": "Nettoyage de machine",
+   "cause": "Essai du 07h:55 à 08h:05",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "221",
    "tache": "TARGET (Grand T1)",
    "cause": "1h25",
    "type": "normal"
@@ -16737,6 +16792,20 @@
    "ligne": "221",
    "tache": "TARGET (Anticipation Feeder)",
    "cause": "30 min = anticipation -26°C",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "tache": "Distributeur sous verre",
+   "cause": "Enverrage goulotte",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "tache": "Machine complete avec flacon",
+   "cause": "Sec 08 changement cylindre",
    "type": "libre"
   },
   {
