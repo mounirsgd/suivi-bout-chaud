@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-21T02:22:06",
+ "derniere_maj": "2026-12-21T08:57:45",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8654,6 +8654,43 @@
      "texte": "Machine très sale"
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "metrique": "NET",
+   "duree_min": 30,
+   "objectif_min": 15,
+   "details": [
+    {
+     "tache": "Nettoyage de machine",
+     "texte": "Manque de personnel"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "metrique": "PT1",
+   "duree_min": 90,
+   "objectif_min": 140,
+   "details": []
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "metrique": "RON",
+   "duree_min": 15,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "232",
+   "metrique": "PT1",
+   "duree_min": 15,
+   "objectif_min": 105,
+   "details": []
   }
  ],
  "demarrages": [
@@ -16867,6 +16904,13 @@
    "tache": "TARGET (Anticipation Feeder)",
    "cause": "30 min = anticipation -26°C",
    "type": "libre"
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "tache": "Nettoyage de machine",
+   "cause": "Manque de personnel",
+   "type": "motif"
   },
   {
    "date": "2026-12-21",
