@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-22T03:59:01",
+ "derniere_maj": "2026-12-22T08:57:16",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8691,6 +8691,64 @@
    "duree_min": 15,
    "objectif_min": 105,
    "details": []
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "222",
+   "metrique": "PT1",
+   "duree_min": 10,
+   "objectif_min": 10,
+   "details": []
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "233",
+   "metrique": "NET",
+   "duree_min": 25,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "233",
+   "metrique": "RON",
+   "duree_min": 35,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "metrique": "NET",
+   "duree_min": 33,
+   "objectif_min": 15,
+   "details": [
+    {
+     "tache": "Nettoyage de machine",
+     "texte": "Machine très sale"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "metrique": "PT1",
+   "duree_min": 66,
+   "objectif_min": 75,
+   "details": [
+    {
+     "tache": "Cote Finisseur",
+     "texte": "Sec 5, problème zero inversion, Sec 2 démouleur non conforme"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "metrique": "RON",
+   "duree_min": 16,
+   "objectif_min": 15,
+   "details": []
   }
  ],
  "demarrages": [
@@ -16966,6 +17024,20 @@
    "ligne": "233",
    "tache": "TARGET (Petit t1)",
    "cause": "85 min = catégorie 3",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "tache": "Nettoyage de machine",
+   "cause": "Machine très sale",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "tache": "Cote Finisseur",
+   "cause": "Sec 5, problème zero inversion, Sec 2 démouleur non conforme",
    "type": "libre"
   },
   {
