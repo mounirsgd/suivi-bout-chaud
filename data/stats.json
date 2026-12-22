@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-22T12:34:39",
+ "derniere_maj": "2026-12-22T17:23:58",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -9359,6 +9359,10 @@
   {
    "date": "2026-12-24",
    "ligne": "221"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235"
   }
  ],
  "causes": [
@@ -17102,6 +17106,20 @@
    "ligne": "221",
    "tache": "TARGET (Petit t1)",
    "cause": "75 min = catégorie 3",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "tache": "TARGET (Grand T1)",
+   "cause": "3h:05",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "tache": "TARGET (Petit t1)",
+   "cause": "95 min = catégorie 3 + Déflecteur",
    "type": "libre"
   }
  ]
