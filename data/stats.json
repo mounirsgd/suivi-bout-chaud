@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-23T12:10:36",
+ "derniere_maj": "2026-12-23T17:01:24",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -9392,6 +9392,26 @@
   {
    "date": "2026-12-28",
    "ligne": "235"
+  },
+  {
+   "date": "2026-12-29",
+   "ligne": "222"
+  },
+  {
+   "date": "2026-12-29",
+   "ligne": "224"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235"
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224"
   }
  ],
  "causes": [
@@ -17156,6 +17176,62 @@
    "ligne": "235",
    "tache": "TARGET (Petit t1)",
    "cause": "95 min = catégorie 3 + Déflecteur",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-29",
+   "ligne": "222",
+   "tache": "TARGET (Petit t1)",
+   "cause": "Catégorie 3 + Charn EB\\Fin + Defl= 45+15+25",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-29",
+   "ligne": "224",
+   "tache": "TARGET (Petit t1)",
+   "cause": "Catégorie 3 + charn EB\\FIN= 40 + 15 = 55",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
+   "tache": "TARGET (Grand T1)",
+   "cause": "2 h",
+   "type": "normal"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
+   "tache": "TARGET (Petit t1)",
+   "cause": "Catégorie 3 + Charnière EB= 75 + 15 = 90 min",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "tache": "TARGET (Grand T1)",
+   "cause": "2 h: 20",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "tache": "TARGET (Petit t1)",
+   "cause": "Catégorie 3 + Déflecteurs = 75 + 20 = 95 min",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
+   "tache": "TARGET (Grand T1)",
+   "cause": "1h: 40",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
+   "tache": "TARGET (Petit t1)",
+   "cause": "Catégorie 3 + Déflecteurs = 40 + 15 = 55 min",
    "type": "libre"
   }
  ]
