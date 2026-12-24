@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-24T03:30:17",
+ "derniere_maj": "2026-12-24T08:53:47",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8786,6 +8786,43 @@
    "duree_min": 25,
    "objectif_min": 15,
    "details": []
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "metrique": "NET",
+   "duree_min": 15,
+   "objectif_min": 15,
+   "details": [
+    {
+     "tache": "Nettoyage de machine",
+     "texte": "Machine arrêté à 06:30 au lieu de 06:45"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "metrique": "PT1",
+   "duree_min": 80,
+   "objectif_min": 75,
+   "details": []
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "metrique": "RON",
+   "duree_min": 15,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "metrique": "SO3",
+   "duree_min": 70,
+   "objectif_min": null,
+   "details": []
   }
  ],
  "demarrages": [
@@ -17148,6 +17185,13 @@
    "ligne": "222",
    "tache": "TARGET (Petit t1)",
    "cause": "85 min = catégorie 3 + changement charnières FI +déflecteurs = 45+15+25",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "tache": "Nettoyage de machine",
+   "cause": "Machine arrêté à 06:30 au lieu de 06:45",
    "type": "libre"
   },
   {
