@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-24T08:53:47",
+ "derniere_maj": "2026-12-24T12:18:58",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -17192,6 +17192,13 @@
    "ligne": "221",
    "tache": "Nettoyage de machine",
    "cause": "Machine arrêté à 06:30 au lieu de 06:45",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "tache": "Machine complete avec flacon",
+   "cause": "S08, fond enverree: bras inversion cassé",
    "type": "libre"
   },
   {
