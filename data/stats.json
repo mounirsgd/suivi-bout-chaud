@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-28T09:51:08",
+ "derniere_maj": "2026-12-28T14:05:01",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8827,13 +8827,30 @@
   {
    "date": "2026-12-28",
    "ligne": "235",
+   "metrique": "MR2",
+   "duree_min": 55,
+   "objectif_min": 15,
+   "details": [
+    {
+     "tache": "Cote Finisseur",
+     "texte": "Sous-effectif : 3 côté finisseur. Fin montage mécanique à 8h20. Réglages horizontalité sections 1 et 3 de 8h30 à 8h50."
+    },
+    {
+     "tache": "Cote Ebaucheur",
+     "texte": "Sous-effectif : 2 côté ébaucheur (puis 4 à partir de 8h05 pour changement déflecteurs avec aide mécanos atelier IS). Fin montage mécanique à 8h30. Réglages horizontalité sections 1 et 3 de 8h30 à 8h50."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
    "metrique": "NET",
    "duree_min": 15,
    "objectif_min": 15,
    "details": [
     {
      "tache": "Nettoyage de machine",
-     "texte": "Manque de personnel | Manque de personnel BF + 17 numéros en casse BC en prise de poste"
+     "texte": "Manque de personnel | Prise de poste BC : Manque de personnel BF (envoi production au trou) + 17/24 numéros en casse BC -> Décision chef d'équipe de stopper la prod. \nNettoyage bon. Qq débris de verre plateau bloc valves ébaucheur."
     }
    ]
   },
@@ -8841,9 +8858,18 @@
    "date": "2026-12-28",
    "ligne": "235",
    "metrique": "PT1",
-   "duree_min": 85,
+   "duree_min": 99,
    "objectif_min": 95,
-   "details": []
+   "details": [
+    {
+     "tache": "Cote Finisseur",
+     "texte": "Sous-effectif : 3 côté finisseur. Fin montage mécanique à 8h20. Réglages horizontalité sections 1 et 3 de 8h30 à 8h50."
+    },
+    {
+     "tache": "Cote Ebaucheur",
+     "texte": "Sous-effectif : 2 côté ébaucheur (puis 4 à partir de 8h05 pour changement déflecteurs avec aide mécanos atelier IS). Fin montage mécanique à 8h30. Réglages horizontalité sections 1 et 3 de 8h30 à 8h50."
+    }
+   ]
   },
   {
    "date": "2026-12-28",
@@ -8852,6 +8878,19 @@
    "duree_min": 32,
    "objectif_min": 15,
    "details": []
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "metrique": "TCH",
+   "duree_min": 344,
+   "objectif_min": 185,
+   "details": [
+    {
+     "tache": "Nettoyage de machine",
+     "texte": "Manque de personnel | Prise de poste BC : Manque de personnel BF (envoi production au trou) + 17/24 numéros en casse BC -> Décision chef d'équipe de stopper la prod. \nNettoyage bon. Qq débris de verre plateau bloc valves ébaucheur."
+    }
+   ]
   }
  ],
  "demarrages": [
@@ -17255,7 +17294,49 @@
    "date": "2026-12-28",
    "ligne": "235",
    "tache": "Nettoyage de machine",
-   "cause": "Manque de personnel BF + 17 numéros en casse BC en prise de poste",
+   "cause": "Prise de poste BC : Manque de personnel BF (envoi production au trou) + 17/24 numéros en casse BC -> Décision chef d'équipe de stopper la prod. \nNettoyage bon. Qq débris de verre plateau bloc valves ébaucheur.",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "tache": "Cote Finisseur",
+   "cause": "Sous-effectif : 3 côté finisseur. Fin montage mécanique à 8h20. Réglages horizontalité sections 1 et 3 de 8h30 à 8h50.",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "tache": "Cote Ebaucheur",
+   "cause": "Sous-effectif : 2 côté ébaucheur (puis 4 à partir de 8h05 pour changement déflecteurs avec aide mécanos atelier IS). Fin montage mécanique à 8h30. Réglages horizontalité sections 1 et 3 de 8h30 à 8h50.",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "tache": "Entonnoir sous verre",
+   "cause": "Préparation support tubes guide paraison pendant changements ébaucheurs et finisseurs. \nArrivée feedermans pour tube guide + distributeur 10 minutes après fin réglages horizontalité eb (gain possible). Remplacement pièce coupe ciseaux (à préciser) avant de mettre le tube guide sous verre.",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "tache": "Demarrage section sans flacon",
+   "cause": "2 chefs de section dès 8h20.",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "tache": "Debut section avec flacon",
+   "cause": "Retours TV : 3 déflecteurs milieu mal enclenchés au niveau des tétons de réglage (sections 1, 2, 7 d'après TV). Qq fourrures moules de bagues montées à l'envers.\nDémarrage très compliqué avec enverrages (en partie lié à blocages poinçons dans fourrures moules de bagues).",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "tache": "Changement Traitement Surface",
+   "cause": "Début nettoyage à 7h00. Début remplacement à 2 à 7h15. Fin traitement chaud à 7h40. Fin traitement froid à 8h.",
    "type": "libre"
   },
   {
