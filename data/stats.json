@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-28T02:58:13",
+ "derniere_maj": "2026-12-28T09:51:08",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8823,6 +8823,35 @@
    "duree_min": 70,
    "objectif_min": null,
    "details": []
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "metrique": "NET",
+   "duree_min": 15,
+   "objectif_min": 15,
+   "details": [
+    {
+     "tache": "Nettoyage de machine",
+     "texte": "Manque de personnel | Manque de personnel BF + 17 numéros en casse BC en prise de poste"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "metrique": "PT1",
+   "duree_min": 85,
+   "objectif_min": 95,
+   "details": []
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "metrique": "RON",
+   "duree_min": 32,
+   "objectif_min": 15,
+   "details": []
   }
  ],
  "demarrages": [
@@ -17213,6 +17242,20 @@
    "ligne": "221",
    "tache": "TARGET (Petit t1)",
    "cause": "75 min = catégorie 3",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "tache": "Nettoyage de machine",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "tache": "Nettoyage de machine",
+   "cause": "Manque de personnel BF + 17 numéros en casse BC en prise de poste",
    "type": "libre"
   },
   {
