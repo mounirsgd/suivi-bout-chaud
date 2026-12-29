@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-29T09:39:48",
+ "derniere_maj": "2026-12-29T13:26:47",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8903,6 +8903,23 @@
   {
    "date": "2026-12-29",
    "ligne": "222",
+   "metrique": "PT1",
+   "duree_min": 100,
+   "objectif_min": 85,
+   "details": [
+    {
+     "tache": "Cote Finisseur",
+     "texte": "Manque d'effectif 4"
+    },
+    {
+     "tache": "Cote Ebaucheur",
+     "texte": "Manque d'effectif 4"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ligne": "222",
    "metrique": "RON",
    "duree_min": 35,
    "objectif_min": 15,
@@ -8922,7 +8939,16 @@
    "metrique": "PT1",
    "duree_min": 89,
    "objectif_min": 55,
-   "details": []
+   "details": [
+    {
+     "tache": "Cote Finisseur",
+     "texte": "Manque d'effectif 4"
+    },
+    {
+     "tache": "Cote Ebaucheur",
+     "texte": "Manque d'effectif 4"
+    }
+   ]
   },
   {
    "date": "2026-12-29",
@@ -17396,8 +17422,22 @@
   {
    "date": "2026-12-29",
    "ligne": "222",
+   "tache": "Cote Finisseur",
+   "cause": "Manque d'effectif 4",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-29",
+   "ligne": "222",
    "tache": "TARGET (Petit t1)",
    "cause": "Catégorie 3 + Charn EB\\Fin + Defl= 45+15+25",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-29",
+   "ligne": "224",
+   "tache": "Cote Finisseur",
+   "cause": "Manque d'effectif 4",
    "type": "libre"
   },
   {
