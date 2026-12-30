@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-30T09:22:29",
+ "derniere_maj": "2026-12-30T12:43:30",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8977,7 +8977,16 @@
    "metrique": "PT1",
    "duree_min": 67,
    "objectif_min": 90,
-   "details": []
+   "details": [
+    {
+     "tache": "Cote Finisseur",
+     "texte": "S04 problème électrique (reset section). Sous effectif, 2 coté ébaucheur, 3 coté finisseur"
+    },
+    {
+     "tache": "Cote Ebaucheur",
+     "texte": "S04 problème électrique (reset section). Sous effectif, 2 coté ébaucheur, 3 coté finisseur"
+    }
+   ]
   },
   {
    "date": "2026-12-30",
@@ -17517,6 +17526,20 @@
    "tache": "Nettoyage de machine",
    "cause": "Machine très sale",
    "type": "motif"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
+   "tache": "Cote Finisseur",
+   "cause": "S04 problème électrique (reset section). Sous effectif, 2 coté ébaucheur, 3 coté finisseur",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
+   "tache": "Debut section avec flacon",
+   "cause": "S01, réglage pince",
+   "type": "libre"
   },
   {
    "date": "2026-12-30",
