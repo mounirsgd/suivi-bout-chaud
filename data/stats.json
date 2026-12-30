@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-30T03:34:49",
+ "derniere_maj": "2026-12-30T09:22:29",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -8957,6 +8957,70 @@
    "duree_min": 14,
    "objectif_min": 15,
    "details": []
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
+   "metrique": "NET",
+   "duree_min": 50,
+   "objectif_min": 15,
+   "details": [
+    {
+     "tache": "Nettoyage de machine",
+     "texte": "Machine très sale"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
+   "metrique": "PT1",
+   "duree_min": 67,
+   "objectif_min": 90,
+   "details": []
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "metrique": "NET",
+   "duree_min": 15,
+   "objectif_min": 15,
+   "details": [
+    {
+     "tache": "Nettoyage de machine",
+     "texte": "Commancé par la 35 au lieu de la 21"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "metrique": "PT1",
+   "duree_min": 90,
+   "objectif_min": 95,
+   "details": [
+    {
+     "tache": "Cote Finisseur",
+     "texte": "Manque pincettes (non fournis), sous effectif (3 coté finisseur)"
+    },
+    {
+     "tache": "Cote Ebaucheur",
+     "texte": "Sous effectif (2  coté ébaucheur)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "metrique": "RON",
+   "duree_min": 20,
+   "objectif_min": 15,
+   "details": [
+    {
+     "tache": "Changement rondelle (cuvette)",
+     "texte": "Ch"
+    }
+   ]
   }
  ],
  "demarrages": [
@@ -17450,6 +17514,13 @@
   {
    "date": "2026-12-30",
    "ligne": "221",
+   "tache": "Nettoyage de machine",
+   "cause": "Machine très sale",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
    "tache": "TARGET (Grand T1)",
    "cause": "2 h",
    "type": "normal"
@@ -17459,6 +17530,41 @@
    "ligne": "221",
    "tache": "TARGET (Petit t1)",
    "cause": "Catégorie 3 + Charnière EB= 75 + 15 = 90 min",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "tache": "Nettoyage de machine",
+   "cause": "Commancé par la 35 au lieu de la 21",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "tache": "Changement rondelle (cuvette)",
+   "cause": "Ch",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "tache": "Cote Finisseur",
+   "cause": "Manque pincettes (non fournis), sous effectif (3 coté finisseur)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "tache": "Cote Ebaucheur",
+   "cause": "Sous effectif (2  coté ébaucheur)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "tache": "Machine complete avec flacon",
+   "cause": "S06, réglage pince",
    "type": "libre"
   },
   {
