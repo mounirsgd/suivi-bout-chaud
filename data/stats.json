@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-31T03:45:04",
+ "derniere_maj": "2026-12-31T09:28:36",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -9030,6 +9030,31 @@
      "texte": "Ch"
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
+   "metrique": "PT1",
+   "duree_min": 90,
+   "objectif_min": 55,
+   "details": [
+    {
+     "tache": "Cote Finisseur",
+     "texte": "Sous effectif: 2 coté finisseur"
+    },
+    {
+     "tache": "Cote Ebaucheur",
+     "texte": "Sous effectif: 2 coté ébaucheur"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
+   "metrique": "RON",
+   "duree_min": 14,
+   "objectif_min": 15,
+   "details": []
   }
  ],
  "demarrages": [
@@ -17602,6 +17627,27 @@
    "ligne": "235",
    "tache": "TARGET (Petit t1)",
    "cause": "Catégorie 3 + Déflecteurs = 75 + 20 = 95 min",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
+   "tache": "Cote Finisseur",
+   "cause": "Sous effectif: 2 coté finisseur",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
+   "tache": "Cote Ebaucheur",
+   "cause": "Sous effectif: 2 coté ébaucheur",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
+   "tache": "Debut section avec flacon",
+   "cause": "S01, réglage inversion",
    "type": "libre"
   },
   {
