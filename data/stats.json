@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-31T09:28:36",
+ "derniere_maj": "2026-12-31T12:58:32",
  "metriques": {
   "TCH": "T1 = Temps de changement",
   "NET": "Nettoyage machine",
@@ -9034,6 +9034,14 @@
   {
    "date": "2026-12-31",
    "ligne": "224",
+   "metrique": "NET",
+   "duree_min": 20,
+   "objectif_min": 15,
+   "details": []
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
    "metrique": "PT1",
    "duree_min": 90,
    "objectif_min": 55,
@@ -9680,6 +9688,14 @@
   },
   {
    "date": "2026-12-31",
+   "ligne": "224"
+  },
+  {
+   "date": "2027-01-04",
+   "ligne": "222"
+  },
+  {
+   "date": "2027-01-04",
    "ligne": "224"
   }
  ],
@@ -17659,6 +17675,20 @@
   },
   {
    "date": "2026-12-31",
+   "ligne": "224",
+   "tache": "TARGET (Petit t1)",
+   "cause": "Catégorie 3 + Déflecteurs = 40 + 15 = 55 min",
+   "type": "libre"
+  },
+  {
+   "date": "2027-01-04",
+   "ligne": "222",
+   "tache": "TARGET (Petit t1)",
+   "cause": "Catégorie 3 = 45 min",
+   "type": "libre"
+  },
+  {
+   "date": "2027-01-04",
    "ligne": "224",
    "tache": "TARGET (Petit t1)",
    "cause": "Catégorie 3 + Déflecteurs = 40 + 15 = 55 min",
